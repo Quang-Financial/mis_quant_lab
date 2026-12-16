@@ -1,4 +1,4 @@
-# Báo cáo Kiểm định Tuần tự V2 - 2 Rổ Độc lập (2026-12-16 20:24:48 VN)
+# Báo cáo Kiểm định Tuần tự V2 - 2 Rổ Độc lập (2026-12-16 21:06:37 VN)
 
 - **Phạm vi:** `2017-01-01 -> Nay` | Khung: `1d,1w` | Cấp `k=[1, 2, 3, 4]`
 - **Tổng tổ hợp Mua đã sinh:** 3340 | **Đã backtest In-Sample 70%:** 11430
