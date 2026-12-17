@@ -1,5 +1,5 @@
 {
-  "generated_at_vn": "2026-12-16 21:06:37",
+  "generated_at_vn": "2026-12-17 15:57:19",
   "start_date": "2017-01-01",
   "timeframes": [
     "1d",
@@ -19,7 +19,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -117,7 +117,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -230,7 +230,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -313,7 +313,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -426,7 +426,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -524,7 +524,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -622,7 +622,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -705,7 +705,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -803,7 +803,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -886,7 +886,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2483,
+      "candles": 2484,
       "tier_results": [
         {
           "k": 1,
@@ -984,7 +984,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1067,7 +1067,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1180,7 +1180,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1278,7 +1278,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1391,7 +1391,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1489,7 +1489,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1602,7 +1602,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1685,7 +1685,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1783,7 +1783,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
@@ -1896,7 +1896,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 516,
+      "candles": 517,
       "tier_results": [
         {
           "k": 1,
