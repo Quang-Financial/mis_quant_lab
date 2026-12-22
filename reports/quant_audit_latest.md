@@ -1,4 +1,4 @@
-# Báo cáo Kiểm định Tuần tự V2 - 2 Rổ Độc lập (2026-12-21 16:06:20 VN)
+# Báo cáo Kiểm định Tuần tự V2 - 2 Rổ Độc lập (2026-12-22 22:51:51 VN)
 
 - **Phạm vi:** `2017-01-01 -> Nay` | Khung: `1d,1w` | Cấp `k=[1, 2, 3, 4]`
 - **Tổng tổ hợp Mua đã sinh:** 3340 | **Đã backtest In-Sample 70%:** 11430
@@ -6,9 +6,9 @@
 
 | Mã | Rổ | TF | k | Sinh/Lọt T1 | Test T2 | Trạng thái | Lệnh IS | PF IS | ROI IS | MDD IS | OOS ROI | OOS PF | Plateau |
 | :--- | :--- | :--- | ---: | :---: | ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **FPT** | VALUE_DIP | 1d | k=1 | 10/10 | 50 | WATCH_ONLY | 10 | 6.46 | 340.8% | -23.4% | -47.1% | 0.07 | 100.0% |
-| **FPT** | VALUE_DIP | 1d | k=2 | 37/30 | 150 | WATCH_ONLY | 11 | 6.82 | 409.1% | -25.7% | -28.5% | 0.6 | 100.0% |
-| **FPT** | VALUE_DIP | 1d | k=3 | 60/25 | 125 | WATCH_ONLY | 7 | 8.22 | 279.2% | -25.5% | -50.4% | 0.08 | 100.0% |
+| **FPT** | VALUE_DIP | 1d | k=1 | 10/10 | 50 | WATCH_ONLY | 10 | 6.46 | 340.8% | -23.4% | -46.3% | 0.07 | 100.0% |
+| **FPT** | VALUE_DIP | 1d | k=2 | 37/30 | 150 | WATCH_ONLY | 11 | 6.82 | 409.1% | -25.7% | -27.4% | 0.6 | 100.0% |
+| **FPT** | VALUE_DIP | 1d | k=3 | 60/25 | 125 | WATCH_ONLY | 7 | 8.22 | 279.2% | -25.5% | -49.7% | 0.08 | 100.0% |
 | **FPT** | VALUE_DIP | 1d | k=4 | 36/0 | 0 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
 | **FPT** | TREND_MOMENTUM | 1d | k=1 | 11/11 | 44 | WATCH_ONLY | 54 | 1.85 | 292.5% | -25.4% | 16.1% | 1.22 | 100.0% |
 | **FPT** | TREND_MOMENTUM | 1d | k=2 | 45/45 | 180 | WATCH_ONLY | 23 | 2.62 | 303.8% | -26.0% | 7.6% | 1.13 | 100.0% |
@@ -46,45 +46,45 @@
 | **MWG** | TREND_MOMENTUM | 1d | k=2 | 45/45 | 180 | WATCH_ONLY | 34 | 1.4 | 45.9% | -29.8% | -6.0% | 0.9 | 66.7% |
 | **MWG** | TREND_MOMENTUM | 1d | k=3 | 81/81 | 324 | WATCH_ONLY | 16 | 2.57 | 115.2% | -27.4% | 34.4% | 1.81 | 85.7% |
 | **MWG** | TREND_MOMENTUM | 1d | k=4 | 54/54 | 216 | WATCH_ONLY | 14 | 2.57 | 120.3% | -25.8% | 33.6% | 1.96 | 88.9% |
-| **FPT** | VALUE_DIP | 1w | k=1 | 10/9 | 45 | WATCH_ONLY | 17 | 3.52 | 321.9% | -24.8% | -35.3% | 0.48 | 100.0% |
-| **FPT** | VALUE_DIP | 1w | k=2 | 37/16 | 80 | WATCH_ONLY | 11 | 5.46 | 214.9% | -21.9% | 20.0% | 4.76 | 100.0% |
+| **FPT** | VALUE_DIP | 1w | k=1 | 10/9 | 45 | WATCH_ONLY | 17 | 3.52 | 327.6% | -24.8% | -34.3% | 0.48 | 100.0% |
+| **FPT** | VALUE_DIP | 1w | k=2 | 37/16 | 80 | WATCH_ONLY | 11 | 5.46 | 219.1% | -21.9% | 20.0% | 4.76 | 100.0% |
 | **FPT** | VALUE_DIP | 1w | k=3 | 60/0 | 0 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
 | **FPT** | VALUE_DIP | 1w | k=4 | 36/0 | 0 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
-| **FPT** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 17 | 3.1 | 283.1% | -29.1% | -38.8% | 0.46 | 100.0% |
-| **FPT** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 17 | 3.05 | 271.3% | -29.1% | -8.8% | 0.78 | 100.0% |
-| **FPT** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | PASS_3_STAGE | 13 | 3.94 | 159.1% | -16.6% | 10.4% | 1.51 | 100.0% |
-| **FPT** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | PASS_3_STAGE | 11 | 4.9 | 150.4% | -14.7% | 6.1% | 2.78 | 100.0% |
-| **MBB** | VALUE_DIP | 1w | k=1 | 10/10 | 50 | WATCH_ONLY | 5 | 2.47 | 80.8% | -18.7% | 0.0% | 0.0 | 100.0% |
-| **MBB** | VALUE_DIP | 1w | k=2 | 37/34 | 170 | WATCH_ONLY | 4 | 5.0 | 110.0% | -8.8% | 0.0% | 0.0 | 100.0% |
-| **MBB** | VALUE_DIP | 1w | k=3 | 60/31 | 155 | WATCH_ONLY | 2 | 14.1 | 70.6% | -15.7% | 0.0% | 0.0 | 83.3% |
+| **FPT** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 17 | 3.1 | 288.2% | -29.1% | -37.8% | 0.46 | 100.0% |
+| **FPT** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 17 | 3.05 | 276.3% | -29.1% | -8.8% | 0.78 | 100.0% |
+| **FPT** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | PASS_3_STAGE | 13 | 3.94 | 162.6% | -16.6% | 10.4% | 1.51 | 100.0% |
+| **FPT** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | PASS_3_STAGE | 11 | 4.9 | 153.8% | -14.7% | 27.2% | 7.58 | 100.0% |
+| **MBB** | VALUE_DIP | 1w | k=1 | 10/10 | 50 | WATCH_ONLY | 5 | 2.47 | 98.8% | -18.7% | 0.0% | 0.0 | 100.0% |
+| **MBB** | VALUE_DIP | 1w | k=2 | 37/34 | 170 | WATCH_ONLY | 2 | 5.0 | 133.5% | -12.5% | 0.0% | 0.0 | 100.0% |
+| **MBB** | VALUE_DIP | 1w | k=3 | 60/31 | 155 | WATCH_ONLY | 2 | 14.1 | 87.5% | -15.7% | 0.0% | 0.0 | 83.3% |
 | **MBB** | VALUE_DIP | 1w | k=4 | 36/3 | 15 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
-| **MBB** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 20 | 2.19 | 148.1% | -27.9% | -24.0% | 0.57 | 100.0% |
+| **MBB** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 20 | 2.19 | 171.7% | -27.9% | -16.8% | 0.67 | 100.0% |
 | **MBB** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 11 | 4.02 | 118.2% | -13.2% | -16.3% | 0.43 | 85.7% |
 | **MBB** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | PASS_3_STAGE | 10 | 4.7 | 135.2% | -13.5% | 4.9% | 1.51 | 87.5% |
 | **MBB** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | PASS_3_STAGE | 10 | 4.43 | 114.4% | -13.5% | 4.9% | 1.51 | 88.9% |
 | **GMD** | VALUE_DIP | 1w | k=1 | 10/10 | 50 | WATCH_ONLY | 3 | 2.45 | 11.5% | -13.2% | -1.5% | 0.0 | 33.3% |
-| **GMD** | VALUE_DIP | 1w | k=2 | 37/30 | 150 | PASS_3_STAGE | 4 | 3.31 | 24.4% | -16.9% | 13.4% | 2.46 | 100.0% |
+| **GMD** | VALUE_DIP | 1w | k=2 | 37/30 | 150 | PASS_3_STAGE | 4 | 3.31 | 24.4% | -16.9% | 13.5% | 2.49 | 100.0% |
 | **GMD** | VALUE_DIP | 1w | k=3 | 60/26 | 130 | PASS_3_STAGE | 4 | 5.0 | 22.4% | -12.8% | 5.0% | 1.5 | 100.0% |
 | **GMD** | VALUE_DIP | 1w | k=4 | 36/0 | 0 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
-| **GMD** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 35 | 1.1 | 8.8% | -24.6% | -30.2% | 0.06 | 0.0% |
-| **GMD** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 19 | 1.27 | 38.3% | -26.4% | -31.9% | 0.0 | 16.7% |
-| **GMD** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | WATCH_ONLY | 19 | 1.27 | 38.3% | -26.4% | -31.9% | 0.0 | 12.5% |
-| **GMD** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | WATCH_ONLY | 16 | 1.13 | 22.0% | -27.9% | -26.7% | 0.0 | 0.0% |
+| **GMD** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 35 | 1.1 | 9.0% | -24.6% | -30.8% | 0.06 | 0.0% |
+| **GMD** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 19 | 1.27 | 39.5% | -26.4% | -31.9% | 0.0 | 16.7% |
+| **GMD** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | WATCH_ONLY | 19 | 1.27 | 39.5% | -26.4% | -31.9% | 0.0 | 12.5% |
+| **GMD** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | WATCH_ONLY | 16 | 1.13 | 23.1% | -27.9% | -20.4% | 0.0 | 0.0% |
 | **HPG** | VALUE_DIP | 1w | k=1 | 10/10 | 50 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
-| **HPG** | VALUE_DIP | 1w | k=2 | 37/33 | 165 | PASS_3_STAGE | 3 | 3.55 | 33.0% | -14.5% | 21.4% | 5.0 | 80.0% |
+| **HPG** | VALUE_DIP | 1w | k=2 | 37/33 | 165 | PASS_3_STAGE | 3 | 3.55 | 33.0% | -14.5% | 21.9% | 5.0 | 80.0% |
 | **HPG** | VALUE_DIP | 1w | k=3 | 60/21 | 105 | WATCH_ONLY | 4 | 4.79 | 36.8% | -26.3% | -5.0% | 0.0 | 80.0% |
 | **HPG** | VALUE_DIP | 1w | k=4 | 36/0 | 0 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
 | **HPG** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | FAIL_FILTER | -- | -- | --% | --% | --% | -- | --% |
-| **HPG** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 22 | 2.37 | 142.5% | -27.5% | -19.5% | 0.07 | 100.0% |
-| **HPG** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | WATCH_ONLY | 22 | 2.37 | 142.5% | -27.5% | -19.5% | 0.07 | 100.0% |
+| **HPG** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 22 | 2.37 | 141.2% | -27.5% | -30.0% | 0.04 | 100.0% |
+| **HPG** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | WATCH_ONLY | 22 | 2.37 | 141.2% | -27.5% | -30.0% | 0.04 | 100.0% |
 | **HPG** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | WATCH_ONLY | 15 | 3.85 | 108.7% | -16.6% | -17.9% | 0.0 | 100.0% |
-| **MWG** | VALUE_DIP | 1w | k=1 | 10/10 | 50 | WATCH_ONLY | 9 | 2.08 | 137.3% | -28.0% | 42.3% | 5.0 | 100.0% |
-| **MWG** | VALUE_DIP | 1w | k=2 | 37/31 | 155 | PASS_3_STAGE | 3 | 31.67 | 222.0% | -19.8% | 20.1% | 3.12 | 100.0% |
-| **MWG** | VALUE_DIP | 1w | k=3 | 60/36 | 180 | PASS_3_STAGE | 3 | 31.67 | 222.0% | -19.8% | 5.2% | 5.0 | 100.0% |
-| **MWG** | VALUE_DIP | 1w | k=4 | 36/12 | 60 | PASS_3_STAGE | 2 | 2.79 | 22.9% | -13.6% | 5.2% | 5.0 | 66.7% |
-| **MWG** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 30 | 1.56 | 71.3% | -22.8% | -26.9% | 0.12 | 80.0% |
-| **MWG** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 29 | 1.68 | 82.2% | -23.1% | -26.9% | 0.12 | 83.3% |
-| **MWG** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | WATCH_ONLY | 29 | 1.68 | 82.2% | -23.1% | -26.9% | 0.12 | 87.5% |
+| **MWG** | VALUE_DIP | 1w | k=1 | 10/10 | 50 | WATCH_ONLY | 9 | 2.08 | 143.1% | -28.0% | 0.0% | 0.0 | 100.0% |
+| **MWG** | VALUE_DIP | 1w | k=2 | 37/31 | 155 | PASS_3_STAGE | 3 | 31.67 | 229.9% | -19.8% | 5.2% | 5.0 | 100.0% |
+| **MWG** | VALUE_DIP | 1w | k=3 | 60/36 | 180 | PASS_3_STAGE | 3 | 31.67 | 229.9% | -19.8% | 5.2% | 5.0 | 100.0% |
+| **MWG** | VALUE_DIP | 1w | k=4 | 36/12 | 60 | PASS_3_STAGE | 2 | 2.79 | 25.9% | -13.6% | 5.2% | 5.0 | 66.7% |
+| **MWG** | TREND_MOMENTUM | 1w | k=1 | 11/11 | 44 | WATCH_ONLY | 30 | 1.56 | 71.3% | -22.8% | -15.2% | 0.64 | 80.0% |
+| **MWG** | TREND_MOMENTUM | 1w | k=2 | 45/45 | 180 | WATCH_ONLY | 29 | 1.68 | 82.2% | -23.1% | -15.2% | 0.64 | 83.3% |
+| **MWG** | TREND_MOMENTUM | 1w | k=3 | 81/81 | 324 | WATCH_ONLY | 29 | 1.68 | 82.2% | -23.1% | -15.2% | 0.64 | 87.5% |
 | **MWG** | TREND_MOMENTUM | 1w | k=4 | 54/54 | 216 | WATCH_ONLY | 22 | 1.28 | 24.9% | -28.7% | -21.0% | 0.34 | 25.0% |
 
 ## Cấu hình Tối ưu Tốt nhất Toàn cục (Theo từng Mã & Rổ)
@@ -100,7 +100,7 @@
 - **MWG [TREND_MOMENTUM | 1d | k=4 | WATCH_ONLY]**: `MUA: EMA20>EMA50 + RSI>55 + CMF>0.05 + Vol>1.5x | BÁN: Trail-10%/SL-8%`
 - **FPT [VALUE_DIP | 1w | k=1 | WATCH_ONLY]**: `MUA: Vol>1.2x | BÁN: Trail-10%`
 - **FPT [TREND_MOMENTUM | 1w | k=3 | PASS_3_STAGE]**: `MUA: EMA20>EMA50 + CMF>0.05 + Vol>1.2x | BÁN: Trail-10%/SL-8%`
-- **MBB [VALUE_DIP | 1w | k=2 | WATCH_ONLY]**: `MUA: Giá<EMA200 + CMF>0.04 | BÁN: Trail-10%`
+- **MBB [VALUE_DIP | 1w | k=2 | WATCH_ONLY]**: `MUA: Giá<EMA200 + CMF>0.02 | BÁN: Trail-14%`
 - **MBB [TREND_MOMENTUM | 1w | k=3 | PASS_3_STAGE]**: `MUA: Giá>EMA50 + CMF>0.05 + Vol>1.5x | BÁN: Trail-10%/SL-8%`
 - **GMD [VALUE_DIP | 1w | k=3 | PASS_3_STAGE]**: `MUA: Giá<EMA100 + CMF>0.00 + Vol>1.5x | BÁN: Trail-10%`
 - **GMD [TREND_MOMENTUM | 1w | k=2 | WATCH_ONLY]**: `MUA: RSI>60 + CMF>0.00 | BÁN: Trail-10%/SL-8%`
