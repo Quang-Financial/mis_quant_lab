@@ -1,5 +1,5 @@
 {
-  "generated_at_vn": "2026-12-22 22:51:51",
+  "generated_at_vn": "2026-12-23 22:46:51",
   "start_date": "2017-01-01",
   "timeframes": [
     "1d",
@@ -19,7 +19,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -34,12 +34,12 @@
             "trades_is": 10,
             "winrate_is": 60.0,
             "pf_is": 6.46,
-            "roi_is": 340.8,
-            "bnh_is": 607.3,
+            "roi_is": 341.3,
+            "bnh_is": 608.0,
             "mdd_is": -23.4,
-            "oos_roi": -46.3,
-            "oos_pf": 0.07,
-            "oos_mdd": -51.0,
+            "oos_roi": -22.6,
+            "oos_pf": 0.68,
+            "oos_mdd": -57.7,
             "plateau_pct": 100.0
           }
         },
@@ -56,10 +56,10 @@
             "trades_is": 11,
             "winrate_is": 54.5,
             "pf_is": 6.82,
-            "roi_is": 409.1,
-            "bnh_is": 607.3,
+            "roi_is": 409.6,
+            "bnh_is": 608.0,
             "mdd_is": -25.7,
-            "oos_roi": -27.4,
+            "oos_roi": -28.0,
             "oos_pf": 0.6,
             "oos_mdd": -59.2,
             "plateau_pct": 100.0
@@ -79,11 +79,11 @@
             "winrate_is": 71.4,
             "pf_is": 8.22,
             "roi_is": 279.2,
-            "bnh_is": 607.3,
+            "bnh_is": 608.0,
             "mdd_is": -25.5,
-            "oos_roi": -49.7,
-            "oos_pf": 0.08,
-            "oos_mdd": -54.0,
+            "oos_roi": -28.6,
+            "oos_pf": 0.62,
+            "oos_mdd": -61.0,
             "plateau_pct": 100.0
           }
         },
@@ -103,10 +103,10 @@
         "trades_is": 11,
         "winrate_is": 54.5,
         "pf_is": 6.82,
-        "roi_is": 409.1,
-        "bnh_is": 607.3,
+        "roi_is": 409.6,
+        "bnh_is": 608.0,
         "mdd_is": -25.7,
-        "oos_roi": -27.4,
+        "oos_roi": -28.0,
         "oos_pf": 0.6,
         "oos_mdd": -59.2,
         "plateau_pct": 100.0
@@ -117,7 +117,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -132,12 +132,12 @@
             "trades_is": 54,
             "winrate_is": 53.7,
             "pf_is": 1.85,
-            "roi_is": 292.5,
-            "bnh_is": 607.3,
+            "roi_is": 292.9,
+            "bnh_is": 608.0,
             "mdd_is": -25.4,
-            "oos_roi": 16.1,
-            "oos_pf": 1.22,
-            "oos_mdd": -38.0,
+            "oos_roi": 13.7,
+            "oos_pf": 1.2,
+            "oos_mdd": -37.4,
             "plateau_pct": 100.0
           }
         },
@@ -154,12 +154,12 @@
             "trades_is": 23,
             "winrate_is": 43.5,
             "pf_is": 2.62,
-            "roi_is": 303.8,
-            "bnh_is": 607.3,
+            "roi_is": 304.2,
+            "bnh_is": 608.0,
             "mdd_is": -26.0,
-            "oos_roi": 7.6,
-            "oos_pf": 1.13,
-            "oos_mdd": -40.8,
+            "oos_roi": 5.2,
+            "oos_pf": 1.09,
+            "oos_mdd": -40.9,
             "plateau_pct": 100.0
           }
         },
@@ -176,8 +176,8 @@
             "trades_is": 14,
             "winrate_is": 50.0,
             "pf_is": 4.02,
-            "roi_is": 221.2,
-            "bnh_is": 607.3,
+            "roi_is": 221.5,
+            "bnh_is": 608.0,
             "mdd_is": -26.8,
             "oos_roi": 19.5,
             "oos_pf": 1.79,
@@ -198,8 +198,8 @@
             "trades_is": 14,
             "winrate_is": 50.0,
             "pf_is": 4.02,
-            "roi_is": 221.2,
-            "bnh_is": 607.3,
+            "roi_is": 221.5,
+            "bnh_is": 608.0,
             "mdd_is": -26.8,
             "oos_roi": 19.5,
             "oos_pf": 1.79,
@@ -216,12 +216,12 @@
         "trades_is": 23,
         "winrate_is": 43.5,
         "pf_is": 2.62,
-        "roi_is": 303.8,
-        "bnh_is": 607.3,
+        "roi_is": 304.2,
+        "bnh_is": 608.0,
         "mdd_is": -26.0,
-        "oos_roi": 7.6,
-        "oos_pf": 1.13,
-        "oos_mdd": -40.8,
+        "oos_roi": 5.2,
+        "oos_pf": 1.09,
+        "oos_mdd": -40.9,
         "plateau_pct": 100.0
       }
     },
@@ -230,7 +230,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -313,7 +313,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -331,9 +331,9 @@
             "roi_is": 197.2,
             "bnh_is": 327.6,
             "mdd_is": -27.2,
-            "oos_roi": 9.3,
-            "oos_pf": 1.13,
-            "oos_mdd": -34.3,
+            "oos_roi": 7.1,
+            "oos_pf": 1.1,
+            "oos_mdd": -34.4,
             "plateau_pct": 100.0
           }
         },
@@ -353,8 +353,8 @@
             "roi_is": 194.4,
             "bnh_is": 327.6,
             "mdd_is": -26.4,
-            "oos_roi": 11.2,
-            "oos_pf": 1.18,
+            "oos_roi": 8.9,
+            "oos_pf": 1.14,
             "oos_mdd": -27.3,
             "plateau_pct": 100.0
           }
@@ -375,8 +375,8 @@
             "roi_is": 155.7,
             "bnh_is": 327.6,
             "mdd_is": -26.6,
-            "oos_roi": 19.0,
-            "oos_pf": 1.35,
+            "oos_roi": 16.1,
+            "oos_pf": 1.3,
             "oos_mdd": -25.3,
             "plateau_pct": 100.0
           }
@@ -397,9 +397,9 @@
             "roi_is": 125.9,
             "bnh_is": 327.6,
             "mdd_is": -25.4,
-            "oos_roi": 36.2,
-            "oos_pf": 2.37,
-            "oos_mdd": -17.7,
+            "oos_roi": 39.2,
+            "oos_pf": 2.45,
+            "oos_mdd": -17.8,
             "plateau_pct": 100.0
           }
         }
@@ -415,8 +415,8 @@
         "roi_is": 194.4,
         "bnh_is": 327.6,
         "mdd_is": -26.4,
-        "oos_roi": 11.2,
-        "oos_pf": 1.18,
+        "oos_roi": 8.9,
+        "oos_pf": 1.14,
         "oos_mdd": -27.3,
         "plateau_pct": 100.0
       }
@@ -426,7 +426,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -466,9 +466,9 @@
             "roi_is": 95.7,
             "bnh_is": 299.3,
             "mdd_is": -17.3,
-            "oos_roi": 27.5,
-            "oos_pf": 2.32,
-            "oos_mdd": -25.7,
+            "oos_roi": 11.0,
+            "oos_pf": 1.61,
+            "oos_mdd": -24.0,
             "plateau_pct": 100.0
           }
         },
@@ -488,9 +488,9 @@
             "roi_is": 7.5,
             "bnh_is": 299.3,
             "mdd_is": -16.9,
-            "oos_roi": 27.5,
-            "oos_pf": 2.32,
-            "oos_mdd": -25.7,
+            "oos_roi": 11.0,
+            "oos_pf": 1.61,
+            "oos_mdd": -24.0,
             "plateau_pct": 66.7
           }
         },
@@ -513,9 +513,9 @@
         "roi_is": 95.7,
         "bnh_is": 299.3,
         "mdd_is": -17.3,
-        "oos_roi": 27.5,
-        "oos_pf": 2.32,
-        "oos_mdd": -25.7,
+        "oos_roi": 11.0,
+        "oos_pf": 1.61,
+        "oos_mdd": -24.0,
         "plateau_pct": 100.0
       }
     },
@@ -524,7 +524,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -622,7 +622,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -705,7 +705,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -803,7 +803,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -825,8 +825,8 @@
             "trades_is": 7,
             "winrate_is": 57.1,
             "pf_is": 1.24,
-            "roi_is": 15.6,
-            "bnh_is": 123.2,
+            "roi_is": 20.4,
+            "bnh_is": 132.8,
             "mdd_is": -27.8,
             "oos_roi": -20.8,
             "oos_pf": 0.33,
@@ -847,8 +847,8 @@
             "trades_is": 9,
             "winrate_is": 66.7,
             "pf_is": 1.46,
-            "roi_is": 11.4,
-            "bnh_is": 123.2,
+            "roi_is": 16.1,
+            "bnh_is": 132.8,
             "mdd_is": -28.7,
             "oos_roi": -6.6,
             "oos_pf": 0.75,
@@ -872,8 +872,8 @@
         "trades_is": 7,
         "winrate_is": 57.1,
         "pf_is": 1.24,
-        "roi_is": 15.6,
-        "bnh_is": 123.2,
+        "roi_is": 20.4,
+        "bnh_is": 132.8,
         "mdd_is": -27.8,
         "oos_roi": -20.8,
         "oos_pf": 0.33,
@@ -886,7 +886,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1d",
-      "candles": 2487,
+      "candles": 2488,
       "tier_results": [
         {
           "k": 1,
@@ -909,7 +909,7 @@
             "winrate_is": 50.0,
             "pf_is": 1.4,
             "roi_is": 45.9,
-            "bnh_is": 123.2,
+            "bnh_is": 132.8,
             "mdd_is": -29.8,
             "oos_roi": -6.0,
             "oos_pf": 0.9,
@@ -931,11 +931,11 @@
             "winrate_is": 50.0,
             "pf_is": 2.57,
             "roi_is": 115.2,
-            "bnh_is": 123.2,
+            "bnh_is": 132.8,
             "mdd_is": -27.4,
-            "oos_roi": 34.4,
-            "oos_pf": 1.81,
-            "oos_mdd": -24.5,
+            "oos_roi": 9.7,
+            "oos_pf": 1.23,
+            "oos_mdd": -24.4,
             "plateau_pct": 85.7
           }
         },
@@ -953,11 +953,11 @@
             "winrate_is": 50.0,
             "pf_is": 2.57,
             "roi_is": 120.3,
-            "bnh_is": 123.2,
+            "bnh_is": 132.8,
             "mdd_is": -25.8,
-            "oos_roi": 33.6,
-            "oos_pf": 1.96,
-            "oos_mdd": -24.7,
+            "oos_roi": 1.9,
+            "oos_pf": 1.05,
+            "oos_mdd": -25.0,
             "plateau_pct": 88.9
           }
         }
@@ -971,11 +971,11 @@
         "winrate_is": 50.0,
         "pf_is": 2.57,
         "roi_is": 120.3,
-        "bnh_is": 123.2,
+        "bnh_is": 132.8,
         "mdd_is": -25.8,
-        "oos_roi": 33.6,
-        "oos_pf": 1.96,
-        "oos_mdd": -24.7,
+        "oos_roi": 1.9,
+        "oos_pf": 1.05,
+        "oos_mdd": -25.0,
         "plateau_pct": 88.9
       }
     },
@@ -984,7 +984,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1002,7 +1002,7 @@
             "roi_is": 327.6,
             "bnh_is": 626.5,
             "mdd_is": -24.8,
-            "oos_roi": -34.3,
+            "oos_roi": -34.9,
             "oos_pf": 0.48,
             "oos_mdd": -57.5,
             "plateau_pct": 100.0
@@ -1056,7 +1056,7 @@
         "roi_is": 327.6,
         "bnh_is": 626.5,
         "mdd_is": -24.8,
-        "oos_roi": -34.3,
+        "oos_roi": -34.9,
         "oos_pf": 0.48,
         "oos_mdd": -57.5,
         "plateau_pct": 100.0
@@ -1067,7 +1067,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1085,7 +1085,7 @@
             "roi_is": 288.2,
             "bnh_is": 626.5,
             "mdd_is": -29.1,
-            "oos_roi": -37.8,
+            "oos_roi": -38.4,
             "oos_pf": 0.46,
             "oos_mdd": -59.9,
             "plateau_pct": 100.0
@@ -1180,7 +1180,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1278,7 +1278,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1391,7 +1391,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1489,7 +1489,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1602,7 +1602,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1685,7 +1685,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1783,7 +1783,7 @@
       "exchange": "HOSE",
       "pool": "VALUE_DIP",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
@@ -1896,7 +1896,7 @@
       "exchange": "HOSE",
       "pool": "TREND_MOMENTUM",
       "timeframe": "1w",
-      "candles": 520,
+      "candles": 521,
       "tier_results": [
         {
           "k": 1,
